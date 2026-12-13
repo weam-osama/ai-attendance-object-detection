@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['Phone', 'black', 'box', 'faces', 'note', 'tissue']
+
+roboflow:
+  workspace: mohamed-madkour
+  project: ai-attendence-yvyrs
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mohamed-madkour/ai-attendence-yvyrs/dataset/1
